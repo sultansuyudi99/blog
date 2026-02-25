@@ -348,14 +348,14 @@ GEM
       fugit (~> 1.11)
       railties (>= 7.1)
       thor (>= 1.3.1)
-    sorbet (0.6.12903)
-      sorbet-static (= 0.6.12903)
-    sorbet-runtime (0.6.12903)
-    sorbet-static (0.6.12903-aarch64-linux)
-    sorbet-static (0.6.12903-x86_64-linux)
-    sorbet-static-and-runtime (0.6.12903)
-      sorbet (= 0.6.12903)
-      sorbet-runtime (= 0.6.12903)
+    sorbet (0.6.12963)
+      sorbet-static (= 0.6.12963)
+    sorbet-runtime (0.6.12963)
+    sorbet-static (0.6.12963-aarch64-linux)
+    sorbet-static (0.6.12963-x86_64-linux)
+    sorbet-static-and-runtime (0.6.12963)
+      sorbet (= 0.6.12963)
+      sorbet-runtime (= 0.6.12963)
     spoom (1.7.11)
       erubi (>= 1.10.0)
       prism (>= 0.28.0)
@@ -594,11 +594,11 @@ CHECKSUMS
   solid_cable (3.0.12) sha256=a168a54731a455d5627af48d8441ea3b554b8c1f6e6cd6074109de493e6b0460
   solid_cache (1.0.10) sha256=bc05a2fb3ac78a6f43cbb5946679cf9db67dd30d22939ededc385cb93e120d41
   solid_queue (1.3.1) sha256=d9580111180c339804ff1a810a7768f69f5dc694d31e86cf1535ff2cd7a87428
-  sorbet (0.6.12903) sha256=569682679264c46faf4609b2ec5f0575f66bf3109119ac823e66a978f54e70f7
-  sorbet-runtime (0.6.12903) sha256=c23968c0dcf5a5db57f32c003fe3db7fb588c168cdd57d92ea4dceaba063118a
-  sorbet-static (0.6.12903-aarch64-linux) sha256=50e223f8ae8fe7b44046b6dcc4119d8e146da1228ea2726c99c79c3e27ca507c
-  sorbet-static (0.6.12903-x86_64-linux) sha256=a9781a4d4eedf96ead6a8beed60f61c9e8e732c27625f196a4a3f870ee170042
-  sorbet-static-and-runtime (0.6.12903) sha256=6ae7b70ddecf504b7eb247f5aa28954c8d0e9e3eeba1e06d6b717db769fd6675
+  sorbet (0.6.12963) sha256=b9c357df5761f925776564a4a6e76595504507b7047a37fbf7078b94571b0ba7
+  sorbet-runtime (0.6.12963) sha256=2f9f6c0aec7155f10733303754f3bce0b03621695571790be9169d1004a21a68
+  sorbet-static (0.6.12963-aarch64-linux) sha256=18eec2b4edf9db658282bae2db520f99559981ed98bee128da16978749569dda
+  sorbet-static (0.6.12963-x86_64-linux) sha256=8752fa127146f6d55bb654a82c6159dd5e522001f8cf906b7be97f5bd4cafb7f
+  sorbet-static-and-runtime (0.6.12963) sha256=8e3ae303963fc4f3a0476d4f3bfc606865be0b462a63522ee0c514a4696ef3bb
   spoom (1.7.11) sha256=4e27384af6d3fde5aadc0287c51e6f76c0802259cbb3b6a67603bf718352f4cf
   sqlite3 (2.9.0-aarch64-linux-gnu) sha256=cfe1e0216f46d7483839719bf827129151e6c680317b99d7b8fc1597a3e13473
   sqlite3 (2.9.0-aarch64-linux-musl) sha256=56a35cb2d70779afc2ac191baf2c2148242285ecfed72f9b021218c5c4917913
